@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1",
+    "name": "Classic UV Sunglasses",
+    "price": 25,
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800",
+    "description": "Premium UV400 protection with a sleek classic frame, perfect for bright summer days."
+  },
+  {
+    "id": "2",
+    "name": "Summer White Dress",
+    "price": 45,
+    "image": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=800",
+    "description": "Breathable 100% cotton white dress designed for maximum comfort and style."
+  },
+  {
+    "id": "3",
+    "name": "Hydrating Sunscreen SPF 50",
+    "price": 18,
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800",
+    "description": "Non-greasy, water-resistant sunscreen that keeps your skin protected and hydrated."
+  },
+  {
+    "id": "4",
+    "name": "Tropical Straw Hat",
+    "price": 30,
+    "image": "https://images.unsplash.com/photo-1533448955264-fed236027a79?w=800",
+    "description": "Handcrafted straw hat providing excellent shade with a touch of tropical elegance."
+  },
+  {
+    "id": "5",
+    "name": "Beach Canvas Tote",
+    "price": 22,
+    "image": "https://images.unsplash.com/photo-1591348278863-a8fb3887e2aa?w=800",
+    "description": "Durable and spacious canvas bag to carry all your beach essentials effortlessly."
+  },
+  {
+    "id": "6",
+    "name": "Floral Summer Shirt",
+    "price": 35,
+    "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800",
+    "description": "Lightweight linen shirt featuring a vibrant floral print for a relaxed vacation look."
+  },
+  {
+    "id": "7",
+    "name": "Comfort Flip-Flops",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1580906853203-f493cea9ff28?w=800",
+    "description": "Soft cushioned footbed flip-flops designed for long walks on the sandy beach."
+  },
+  {
+    "id": "8",
+    "name": "Portable Cooling Fan",
+    "price": 12,
+    "image": "https://images.unsplash.com/photo-1591123120675-6f7f1aae0e5b?w=800",
+    "description": "Compact, rechargeable handheld fan to keep you cool wherever you go."
+  },
+  {
+    "id": "9",
+    "name": "Insulated Water Bottle",
+    "price": 28,
+    "image": "https://images.unsplash.com/photo-1602143307185-84e67439275d?w=800",
+    "description": "Vacuum insulated stainless steel bottle that keeps your drinks ice-cold for 24 hours."
+  },
+  {
+    "id": "10",
+    "name": "Quick-Dry Beach Towel",
+    "price": 20,
+    "image": "https://images.unsplash.com/photo-1590684153482-d617b25f623f?w=800",
+    "description": "Microfiber sand-free towel that dries 3x faster than standard cotton towels."
+  },
+  {
+    "id": "11",
+    "name": "Linen Cargo Shorts",
+    "price": 32,
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=800",
+    "description": "Versatile linen blend shorts with multiple pockets, ideal for outdoor adventures."
+  },
+  {
+    "id": "12",
+    "name": "Waterproof Phone Case",
+    "price": 10,
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800",
+    "description": "Clear waterproof pouch that allows full touchscreen access while swimming."
+  },
+  {
+    "id": "13",
+    "name": "Polarized Sport Shades",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1614715838608-dd527c46231d?w=800",
+    "description": "High-performance polarized lenses perfect for surfing and beach sports."
+  },
+  {
+    "id": "14",
+    "name": "After-Sun Aloe Gel",
+    "price": 14,
+    "image": "https://images.unsplash.com/photo-1552046122-03184de85e08?w=800",
+    "description": "Pure aloe vera extract to soothe and heal skin after a long day in the sun."
+  },
+  {
+    "id": "15",
+    "name": "Mini Picnic Cooler",
+    "price": 55,
+    "image": "https://images.unsplash.com/photo-1581704906775-891dd5207444?w=800",
+    "description": "Easy-to-carry insulated cooler box that keeps your snacks and drinks fresh."
+  }
+]
